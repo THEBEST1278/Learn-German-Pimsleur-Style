@@ -572,3 +572,30 @@ return {
   "zwölf": L("twelve", ["twelve"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ausgang": { en: "exit, way out", match: ["exit"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "Caf": { en: "a café", match: ["café"] },
+  "Café": { en: "a café", match: ["café"] },
+  "großen": { en: "big (a form of groß)", match: [] },
+  "geh": { en: "go! (to a friend)", match: ["go"] },
+  "Markt": { en: "a market", match: ["market"] },
+  "Eier": { en: "eggs", match: ["eggs"] },
+  "Kilo": { en: "a kilo", match: ["a kilo"] },
+  "Tomaten": { en: "tomatoes", match: ["tomatoes"] },
+  "kauf": { en: "buy! (to a friend)", match: ["buy"] },
+  "ersten": { en: "first", match: ["first"] },
+  "Mal": { en: "a time (zum ersten Mal: for the first time)", match: ["time"] },
+  "Hotel": { en: "a hotel", match: ["hotel"] },
+  "Schatz": { en: "treasure; darling, dear", match: ["dear"] },
+  "trink": { en: "drink! (to a friend)", match: ["drink"] },
+  "eines": { en: "one (eines Tages: one day)", match: ["one"] },
+  "Tages": { en: "day (eines Tages: one day)", match: ["day"] },
+  "ging": { en: "went", match: ["went"] },
+  "Julia": { en: "Julia (a name)", match: ["julia"] },
+  "sagte": { en: "said", match: ["said"] },
+  "sie": { en: "she", match: ["she"] },
+  "besorgt": { en: "worried", match: ["worried"] },
+});

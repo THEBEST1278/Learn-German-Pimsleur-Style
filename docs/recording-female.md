@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 653 recorded so far.
+For a woman: these are the forms a woman says. 0 of 685 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -833,3 +833,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f6f11d8698` | groß | grohs | name of ß (letter) |  |
 | `3b3773372a` | weiß | vyes | example for ß: white; I know |  |
 | `e1588771eb` | rot | rot | name of r (letter) |  |
+
+## Short texts
+
+| File name | German | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `f707607a92` | heute geschlossen | HOY-tuh guh-SHLOS-uhn | Signs in town: Closed today |  |
+| `64137e71ba` | Ausgang | OWS-gahng | Signs in town: Exit |  |
+| `0f34713f90` | Toilette | toy-LET-uh | Signs in town: Toilet |  |
+| `ce7932c21c` | Apotheke | ah-poh-TAY-kuh | Signs in town: Pharmacy |  |
+| `039d542cc1` | hallo! ich heiße Anna. | hah-LOH! ikh HYE-suh AHN-ah. | Anna introduces herself: Hello! My name is Anna. |  |
+| `337e7a21f3` | ich wohne in Berlin. | ikh VOH-nuh in behr-LEEN. | Anna introduces herself: I live in Berlin. |  |
+| `0900b0d7dc` | ich bin dreißig, und ich bin Lehrerin. | ikh bin DRYE-sikh, unt ikh bin LAY-ruh-rin. | Anna introduces herself: I'm thirty, and I'm a teacher. |  |
+| `12135f0fc7` | ich bin verheiratet und habe zwei Kinder. | ikh bin fehr-HYE-rah-tuht unt HAH-buh tsvye KIN-duh. | Anna introduces herself: I'm married and I have two children. |  |
+| `1e1ca074c5` | ich mag Musik. | ikh mahk moo-ZEEK. | Anna introduces herself: I like music. |  |
+| `17f2b87058` | geh bitte zum Markt. | gayh BIT-uh tsum mahrkt. | A shopping list: Please go to the market. |  |
+| `ceb1700bff` | wir brauchen Brot, Milch und Eier. | veer BROW-khuhn broht, milkh unt EYE-uh. | A shopping list: We need bread, milk and eggs. |  |
+| `31053419f0` | und ein Kilo Tomaten. | unt eyen KEE-loh TOH-mah-tuhn. | A shopping list: And a kilo of tomatoes. |  |
+| `427a9423a6` | kauf keinen Fisch: das ist zu teuer. | kowf KYE-nuhn fish: dahs ist tsoo TOY-uh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `6d2e7c217c` | danke! bis heute Abend. | DAHN-kuh! bis HOY-tuh AH-buhnt. | A shopping list: Thank you! See you this evening. |  |
+| `2659f1f7ea` | hallo! ich bin jetzt in München. | hah-LOH! ikh bin yetst in MEWN-khuhn. | A message from Munich: Hi! I'm in Munich now. |  |
+| `9bb0907a73` | ich bin zum ersten Mal hier, und es ist sehr schön. | ikh bin tsum ehr-SHTEN mahl heer, unt es ist zehr shurn. | A message from Munich: This is my first time here, and it's very beautiful. |  |
+| `fc5ba548ac` | gestern war ich im Museum. | GES-tuhrn vahr ikh im moo-ZAY-um. | A message from Munich: Yesterday I went to the museum. |  |
+| `722e441677` | das Essen ist sehr gut, und es ist billig. | dahs ES-uhn ist zehr goot, unt es ist BIL-ikh. | A message from Munich: The food is very good, and it's cheap. |  |
+| `268618046f` | morgen regnet es, also bleibe ich im Hotel. | MOR-guhn RAYG-nuht es, AHL-zoh BLYE-buh ikh im hoh-TEL. | A message from Munich: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `5e28a81d17` | ich vermisse dich! | ikh fehr-MIS-uh dikh! | A message from Munich: I miss you! |  |
+| `7b42d11f92` | hallo, mein Schatz! wie geht es dir heute? | hah-LOH, myen shahts! vee gayt es deer HOY-tuh? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `453a789805` | deine Mutter sagt, du hast Fieber. | DYE-nuh MU-tuh zahkt, doo hahst FEE-buh. | A message from Grandma: Your mum says you have a fever. |  |
+| `4cce250295` | trink Tee und schlaf viel. | trink tay unt shlahf feel. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `4cc79de573` | geh morgen nicht zur Arbeit. | gayh MOR-guhn nikht tsoor AHR-byet. | A message from Grandma: Don't go to work tomorrow. |  |
+| `13937f0655` | ich bete für dich. | ikh BAY-tuh fewr dikh. | A message from Grandma: I'm praying for you. |  |
+| `eaf55de8e0` | gute Besserung! Gott segne dich! | GOO-tuh BES-uh-rung! got ZAYG-nuh dikh! | A message from Grandma: Get well soon. God bless you! |  |
+| `09e5f7d31e` | eines Tages ging Julia zum Markt. | EYE-nuhs TAH-guhs ging YOO-lee-ah tsum mahrkt. | The lost wallet: One day Julia went to the market. |  |
+| `0bd489188a` | plötzlich sagte sie: "wo ist mein Portemonnaie?" | PLURTS-likh ZAHK-tuh zee: "voh ist myen port-mo-NAY?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `68eabffe0e` | sie war sehr besorgt. | zee vahr zehr buh-ZORGT. | The lost wallet: She was very worried. |  |
+| `1bdfa8b845` | ein Mann sagte: "ist das Ihr Portemonnaie?" | eyen mahn ZAHK-tuh: "ist dahs eer port-mo-NAY?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ad63c81673` | "ja! danke!", sagte Julia. | "yah! DAHN-kuh!", ZAHK-tuh YOO-lee-ah. | The lost wallet: “Yes! Thank you!” said Julia. |  |
+| `b8d8955c26` | am Ende war sie glücklich. "Gott sei Dank!" | ahm EN-duh vahr zee GLEWK-likh. "got zye dahnk!" | The lost wallet: In the end she was happy. “Thank God!” |  |

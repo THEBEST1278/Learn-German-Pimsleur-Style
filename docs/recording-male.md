@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 653 recorded so far.
+For a man: these are the forms a man says. 0 of 668 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -833,3 +833,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f6f11d8698` | groß | grohs | name of ß (letter) |  |
 | `3b3773372a` | weiß | vyes | example for ß: white; I know |  |
 | `e1588771eb` | rot | rot | name of r (letter) |  |
+
+## Short texts
+
+| File name | German | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `f707607a92` | heute geschlossen | HOY-tuh guh-SHLOS-uhn | Signs in town: Closed today |  |
+| `64137e71ba` | Ausgang | OWS-gahng | Signs in town: Exit |  |
+| `0f34713f90` | Toilette | toy-LET-uh | Signs in town: Toilet |  |
+| `ce7932c21c` | Apotheke | ah-poh-TAY-kuh | Signs in town: Pharmacy |  |
+| `351c5fd627` | hallo! Entschuldigung, ich komme zu spät. | hah-LOH! ent-SHUL-dee-gung, ikh KO-muh tsoo shpayt. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `fbfc7967d6` | es regnet sehr viel. | es RAYG-nuht zehr feel. | A friend who's late: It's raining a lot. |  |
+| `f045736bec` | ich bin im Bus. | ikh bin im bus. | A friend who's late: I'm on the bus. |  |
+| `5cb3b083f1` | in zehn Minuten bin ich im Café. | in tsayn mee-NOO-tuhn bin ikh im kahfé. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `e5dd4c3018` | ich habe großen Hunger! bis später! | ikh HAH-buh GROH-suhn HUNG-uh! bis SHPAY-tuh! | A friend who's late: I'm very hungry! See you soon! |  |
+| `09e5f7d31e` | eines Tages ging Julia zum Markt. | EYE-nuhs TAH-guhs ging YOO-lee-ah tsum mahrkt. | The lost wallet: One day Julia went to the market. |  |
+| `0bd489188a` | plötzlich sagte sie: "wo ist mein Portemonnaie?" | PLURTS-likh ZAHK-tuh zee: "voh ist myen port-mo-NAY?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `68eabffe0e` | sie war sehr besorgt. | zee vahr zehr buh-ZORGT. | The lost wallet: She was very worried. |  |
+| `1bdfa8b845` | ein Mann sagte: "ist das Ihr Portemonnaie?" | eyen mahn ZAHK-tuh: "ist dahs eer port-mo-NAY?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ad63c81673` | "ja! danke!", sagte Julia. | "yah! DAHN-kuh!", ZAHK-tuh YOO-lee-ah. | The lost wallet: “Yes! Thank you!” said Julia. |  |
+| `b8d8955c26` | am Ende war sie glücklich. "Gott sei Dank!" | ahm EN-duh vahr zee GLEWK-likh. "got zye dahnk!" | The lost wallet: In the end she was happy. “Thank God!” |  |
